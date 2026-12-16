@@ -1,0 +1,18 @@
+{
+  "name": "GeoUkur GPS - Ukur Luas & Kavling Tanah",
+  "short_name": "GeoUkur GPS",
+  "description": "Aplikasi ukur luas, keliling, dan potong kavling tanah berbasis GPS dan citra satelit.",
+  "start_url": "/geoukur_GPS/",
+  "scope": "/geoukur_GPS/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/854/854878.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
